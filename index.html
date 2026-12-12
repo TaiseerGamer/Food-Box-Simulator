@@ -4,26 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food Box Simulator</title>
+    <title>Food Box Simulator v0.0.1</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- WINTER EVENT COUNTDOWN -->
+    <div class="winter-banner">
+        <div class="winter-icon">❄️</div>
+        <div class="winter-info">
+            <h2>WINTER EVENT</h2>
+            <p id="eventStatus">The Winter Event starts in:</p>
+            <div id="countdown" class="countdown">
+                <div><strong id="days">00</strong><span>Days</span></div>
+                <div><strong id="hours">00</strong><span>Hours</span></div>
+                <div><strong id="minutes">00</strong><span>Minutes</span></div>
+                <div><strong id="seconds">00</strong><span>Seconds</span></div>
+            </div>
+            <p class="event-time">December 8, 2026 • 1:00 AM EST</p>
+        </div>
+        <div class="winter-icon">🎄</div>
+    </div>
+
     <header>
         <h1>🍔 Food Box Simulator</h1>
         <p>Click coins, open boxes, and collect foods!</p>
+        <span class="version">VERSION 0.0.1</span>
     </header>
 
     <main>
+
         <section class="stats">
             <div class="stat">
                 <span>💰 Money</span>
                 <strong id="money">$0</strong>
             </div>
+
             <div class="stat">
                 <span>🍔 Foods Unlocked</span>
                 <strong id="foodCount">0</strong>
             </div>
+
             <div class="stat">
                 <span>📦 Boxes Opened</span>
                 <strong id="boxCount">0</strong>
@@ -33,7 +54,9 @@
         <section class="clicker">
             <h2>Earn Money</h2>
             <p>Click the coin to earn money!</p>
+
             <button id="coinButton" class="coin">🪙</button>
+
             <h3>+$<span id="clickValue">1</span> per click</h3>
         </section>
 
@@ -86,10 +109,31 @@
             <div id="foodCollection" class="food-grid"></div>
         </section>
 
+        <section class="patch-notes">
+            <h2>📋 Update Log</h2>
+            <div class="patch-card">
+                <h3>❄️ Version 0.0.1 - Winter Countdown Update</h3>
+                <p>• Added Winter Event countdown.</p>
+                <p>• Added winter-themed interface.</p>
+                <p>• Added event starting notification.</p>
+                <p>• Small interface improvements.</p>
+            </div>
+            <div class="patch-card old">
+                <h3>🍔 Version 0.0.0 - Initial Release</h3>
+                <p>• Added coin clicker.</p>
+                <p>• Added 3 food boxes.</p>
+                <p>• Added 30 collectible foods.</p>
+                <p>• Added 6 rarities.</p>
+                <p>• Added automatic saving.</p>
+            </div>
+        </section>
+
         <footer>
             <button id="resetButton" class="reset">Reset Game</button>
             <p>Food Box Simulator © 2026</p>
+            <p>Version 0.0.1</p>
         </footer>
+
     </main>
 
     <script src="script.js"></script>
