@@ -89,3 +89,36 @@ footer { text-align: center; padding: 20px; color: #9ca3b8; } footer p { margin-
   .countdown strong { font-size: 18px; } .event-info h2 { font-size: 17px; }
   .quest-card { align-items: flex-start; flex-direction: column; } .quest-card button { width: 100%; }
 }
+
+/* v0.0.3 — Christmas Event styling */
+.stats { grid-template-columns: repeat(5, 1fr); }
+.christmas-stat strong { color: #ff9baf; }
+.christmas-content {
+  background: linear-gradient(135deg, #183b32, #242438 72%);
+  border: 1px solid #4d9b72;
+  border-radius: 17px;
+  padding: 22px;
+}
+.christmas-content .section-heading p { color: #c3d9ce; }
+.christmas-live-pill { background: #174d36; border-color: #66d69b; color: #c5ffdc; }
+.christmas-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.christmas-panel { background: rgba(20, 48, 37, .72); border-color: #477b5e; }
+.christmas-panel h3 { color: #d7ffe4; }
+.christmas-panel > p { color: #c5d9cc; }
+.candy-price { color: #ff9eb4; }
+.christmas-panel button { background: #218052; }
+.christmas-shop-item { background: #1b3b30; border: 1px solid #3e7457; }
+.christmas-quests { border-color: #477b5e; background: #202b2a; }
+.christmas-quest-card { border-color: #477b5e; }
+.christmas-quest-card button { background: #218052; }
+.christmas-collection { background: #192f29; padding: 20px; border: 1px solid #477b5e; border-radius: 15px; }
+.christmas-collection > p { color: #c2d9ca; }
+.christmas-patch { border-left-color: #58c785; }
+.christmas-patch h3 { color: #9ce8b8; }
+@media (max-width: 900px) {
+  .stats { grid-template-columns: repeat(3, 1fr); }
+  .christmas-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
